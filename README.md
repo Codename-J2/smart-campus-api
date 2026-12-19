@@ -123,7 +123,7 @@ http://localhost:8080/smart-campus-api/api/v1/
 ### Option 2: Maven CLI + Manual Deploy
 
 ```bash
-git clone https://github.com/Janindu-Ekanayake/smart-campus-api.git
+git clone https://github.com/Codename-J2/smart-campus-api.git
 cd smart-campus-api
 mvn clean package
 ```
